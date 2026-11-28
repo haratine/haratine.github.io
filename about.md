@@ -4,7 +4,7 @@ layout: page
 ---
 ![Profile Image]({% if site.external-image %}{{ site.picture }}{% else %}{{ site.url }}/{{ site.picture }}{% endif %})
 
-## Experience
+ ## Experience
 
 <div class="xp">
   <div class="xp-row">
@@ -20,15 +20,23 @@ layout: page
     <div>
       <div class="xp-co">PwC</div>
       <div class="xp-role">Security Engineering</div>
-      <div class="xp-date">2022 - 2026</div>
+      <div class="xp-date">2022 – 2026</div>
     </div>
   </div>
   <div class="xp-row">
     <div class="xp-logo"><img src="/assets/images/knownlogo.png" alt="Known"></div>
     <div>
       <div class="xp-co">Known</div>
-      <div class="xp-role">Systems Administrator</div>
-      <div class="xp-date">2020 - 2022</div>
+      <div class="xp-role">System Administrator</div>
+      <div class="xp-date">2020 – 2022</div>
+    </div>
+  </div>
+  <div class="xp-row">
+    <div class="xp-logo"><img src="/assets/images/deardorfflogo.png" alt="Deardorff Communications"></div>
+    <div>
+      <div class="xp-co">Deardorff Communications</div>
+      <div class="xp-role">IT Security Specialist</div>
+      <div class="xp-date">2017 – 2020</div>
     </div>
   </div>
 </div>
