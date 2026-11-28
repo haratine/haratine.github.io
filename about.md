@@ -43,13 +43,13 @@ layout: page
 
 <style>
 .xp-title { text-align: center !important; margin: 36px auto 8px !important; }
-.xp {
-  width: 100% !important; max-width: 560px !important;
-  margin: 0 auto 40px !important; display: block;
-}
+.xp { margin: 0 auto 40px !important; }
 .xp-row {
-  display: grid; grid-template-columns: 150px 1fr; gap: 24px;
-  align-items: center; padding: 20px 0; border-bottom: 1px solid #eee;
+  display: grid !important;
+  grid-template-columns: 140px 280px;
+  justify-content: center;
+  align-items: center; column-gap: 28px;
+  padding: 20px 0; border-bottom: 1px solid #eee;
 }
 .xp-row:last-child { border-bottom: none; }
 .xp-logo { display: flex; align-items: center; justify-content: center; height: 64px; }
@@ -63,7 +63,7 @@ layout: page
 .xp-role { color: #555; }
 .xp-date { font-size: 0.85em; color: #999; margin-top: 2px; }
 @media (max-width: 520px) {
-  .xp-row { grid-template-columns: 90px 1fr; gap: 16px; }
+  .xp-row { grid-template-columns: 90px 1fr; column-gap: 16px; justify-content: stretch; }
   .xp-logo img { max-width: 90px !important; max-height: 44px !important; }
 }
 </style>
