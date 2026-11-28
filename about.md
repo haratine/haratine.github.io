@@ -4,27 +4,56 @@ layout: page
 ---
 ![Profile Image]({% if site.external-image %}{{ site.picture }}{% else %}{{ site.url }}/{{ site.picture }}{% endif %})
 
-
 ## Experience
 
-<div class="experience">
-  <div class="job">
-    <img src="/assets/images/deloittelogo.png" alt="Deloitte">
-    <div><strong>Deloitte</strong> — Exposure Management<br><small>2026 – present</small></div>
+<div class="xp">
+  <div class="xp-row">
+    <div class="xp-logo"><img src="/assets/images/deloitte.png" alt="Deloitte"></div>
+    <div>
+      <div class="xp-co">Deloitte</div>
+      <div class="xp-role">Exposure Management</div>
+      <div class="xp-date">2026 – present</div>
+    </div>
   </div>
-  <div class="job">
-    <img src="/assets/images/pwclogo.png" alt="PwC">
-    <div><strong>PwC</strong> — Manager, Security Engineering<br><small>Previously DevSecOps Engineer · YYYY – 2026</small></div>
+  <div class="xp-row">
+    <div class="xp-logo"><img src="/assets/images/pwc.png" alt="PwC"></div>
+    <div>
+      <div class="xp-co">PwC</div>
+      <div class="xp-role">Manager, Security Engineering · previously DevSecOps Engineer</div>
+      <div class="xp-date">YYYY – 2026</div>
+    </div>
   </div>
-  <div class="job">
-    <img src="/assets/images/knownlogo.png" alt="Known">
-    <div><strong>Known</strong> — [Title]<br><small>YYYY – YYYY</small></div>
+  <div class="xp-row">
+    <div class="xp-logo"><img src="/assets/images/known.png" alt="Known"></div>
+    <div>
+      <div class="xp-co">Known</div>
+      <div class="xp-role">[Title]</div>
+      <div class="xp-date">YYYY – YYYY</div>
+    </div>
   </div>
 </div>
 
 <style>
-.experience .job { display:flex; align-items:center; gap:16px; margin:18px 0; }
-.experience img { width:72px; height:36px; object-fit:contain; flex-shrink:0; }
+.xp { margin: 20px 0 36px; }
+.xp-row {
+  display: grid; grid-template-columns: 130px 1fr; gap: 28px;
+  align-items: center; text-align: left;
+  padding: 20px 0; border-bottom: 1px solid #eee;
+}
+.xp-row:last-child { border-bottom: none; }
+.xp-logo { display: flex; align-items: center; justify-content: center; height: 60px; }
+.xp-logo img {
+  max-width: 130px !important; max-height: 60px !important;
+  width: auto !important; height: auto !important;
+  margin: 0 !important; border-radius: 0 !important; box-shadow: none !important;
+}
+.xp-co   { font-weight: 600; font-size: 1.1em; color: #222; }
+.xp-role { color: #555; }
+.xp-date { font-size: 0.85em; color: #999; margin-top: 2px; }
+@media (max-width: 520px) {
+  .xp-row { grid-template-columns: 84px 1fr; gap: 16px; }
+  .xp-logo img { max-width: 84px !important; max-height: 40px !important; }
+}
 </style>
 
 
