@@ -4,11 +4,11 @@ layout: page
 ---
 ![Profile Image]({% if site.external-image %}{{ site.picture }}{% else %}{{ site.url }}/{{ site.picture }}{% endif %})
 
- ## Experience
+ <h2 class="xp-title">Experience</h2>
 
 <div class="xp">
   <div class="xp-row">
-    <div class="xp-logo"><img src="/assets/images/deloittelogo.png" alt="Deloitte"></div>
+    <div class="xp-logo"><img src="/assets/images/deloitte.png" alt="Deloitte"></div>
     <div>
       <div class="xp-co">Deloitte</div>
       <div class="xp-role">Exposure Management</div>
@@ -16,7 +16,7 @@ layout: page
     </div>
   </div>
   <div class="xp-row">
-    <div class="xp-logo"><img src="/assets/images/pwclogo.png" alt="PwC"></div>
+    <div class="xp-logo"><img src="/assets/images/pwc.png" alt="PwC"></div>
     <div>
       <div class="xp-co">PwC</div>
       <div class="xp-role">Security Engineering</div>
@@ -24,7 +24,7 @@ layout: page
     </div>
   </div>
   <div class="xp-row">
-    <div class="xp-logo"><img src="/assets/images/knownlogo.png" alt="Known"></div>
+    <div class="xp-logo"><img src="/assets/images/known.png" alt="Known"></div>
     <div>
       <div class="xp-co">Known</div>
       <div class="xp-role">System Administrator</div>
@@ -32,7 +32,7 @@ layout: page
     </div>
   </div>
   <div class="xp-row">
-    <div class="xp-logo"><img src="/assets/images/deardorfflogo.jpeg" alt="Deardorff Communications"></div>
+    <div class="xp-logo"><img src="/assets/images/deardorff.png" alt="Deardorff Communications"></div>
     <div>
       <div class="xp-co">Deardorff Communications</div>
       <div class="xp-role">IT Security Specialist</div>
@@ -42,7 +42,8 @@ layout: page
 </div>
 
 <style>
-.xp { margin: 20px 0 36px; }
+.xp-title { text-align: center; margin: 36px 0 8px; }
+.xp { max-width: 560px; margin: 0 auto 40px; }
 .xp-row {
   display: grid; grid-template-columns: 130px 1fr; gap: 28px;
   align-items: center; text-align: left;
@@ -63,7 +64,6 @@ layout: page
   .xp-logo img { max-width: 84px !important; max-height: 40px !important; }
 }
 </style>
-
 
 
 <p>Hello and welcome to my blog! I would like to take a moment to say a few things and fill up my about page. In the words of Irongeek (and yes, fuzzysecurity too), 
