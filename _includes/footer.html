@@ -1,3 +1,4 @@
 <footer class="footer-main">
-    © {{ site.time | date: "%Y" }} Andrew Haratine
+    © <span class="year">{{ site.time | date: "%Y" }}</span> Andrew Haratine
+<script>document.querySelector('.footer-main .year').textContent = new Date().getFullYear();</script>
 </footer>
