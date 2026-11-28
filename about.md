@@ -8,7 +8,7 @@ layout: page
 
 <div class="xp">
   <div class="xp-row">
-    <div class="xp-logo"><img src="/assets/images/deloitte.png" alt="Deloitte"></div>
+    <div class="xp-logo"><img src="/assets/images/deloittelogo.png" alt="Deloitte"></div>
     <div>
       <div class="xp-co">Deloitte</div>
       <div class="xp-role">Exposure Management</div>
@@ -16,19 +16,19 @@ layout: page
     </div>
   </div>
   <div class="xp-row">
-    <div class="xp-logo"><img src="/assets/images/pwc.png" alt="PwC"></div>
+    <div class="xp-logo"><img src="/assets/images/pwclogo.png" alt="PwC"></div>
     <div>
       <div class="xp-co">PwC</div>
-      <div class="xp-role">Manager, Security Engineering · previously DevSecOps Engineer</div>
-      <div class="xp-date">YYYY – 2026</div>
+      <div class="xp-role">Security Engineering</div>
+      <div class="xp-date">2022 - 2026</div>
     </div>
   </div>
   <div class="xp-row">
-    <div class="xp-logo"><img src="/assets/images/known.png" alt="Known"></div>
+    <div class="xp-logo"><img src="/assets/images/knownlogo.png" alt="Known"></div>
     <div>
       <div class="xp-co">Known</div>
-      <div class="xp-role">[Title]</div>
-      <div class="xp-date">YYYY – YYYY</div>
+      <div class="xp-role">Systems Administrator</div>
+      <div class="xp-date">2020 - 2022</div>
     </div>
   </div>
 </div>
