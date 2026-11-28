@@ -32,7 +32,7 @@ layout: page
     </div>
   </div>
   <div class="xp-row">
-    <div class="xp-logo"><img src="/assets/images/deardorfflogo.png" alt="Deardorff Communications"></div>
+    <div class="xp-logo"><img src="/assets/images/deardorfflogo.jpeg" alt="Deardorff Communications"></div>
     <div>
       <div class="xp-co">Deardorff Communications</div>
       <div class="xp-role">IT Security Specialist</div>
